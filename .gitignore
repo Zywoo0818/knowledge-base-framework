@@ -1,0 +1,50 @@
+# 私有资料：只保留空目录占位
+/raw/**
+!/raw/资料/
+!/raw/复盘/
+!/raw/资料/.gitkeep
+!/raw/复盘/.gitkeep
+/archive/**
+!/archive/.gitkeep
+/tools/哈希校对/*.csv
+
+# 公开模板只包含示例主题；新增公开主题须人工审阅后修改规则
+/wiki/*
+!/wiki/L1-index.md
+!/wiki/log.md
+!/wiki/示例/
+/output/reuse/*
+!/output/reuse/示例/
+/output/one-off/**
+!/output/one-off/.gitkeep
+
+# 个人应用状态、缓存与本地配置
+.obsidian/
+.codeartsdoer/
+.vscode/
+.idea/
+.trash/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+*.zip
+
+# 凭据与环境文件（不能替代内容审阅）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.*
